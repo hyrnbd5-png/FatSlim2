@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FatSlim™ Probiotics (HY7601 + KY1032) | Anti-Obesity Probiotic Ingredient</title>
+  <meta name="description" content="FatSlim™ Probiotics (L. curvatus HY7601 + L. plantarum KY1032): clinically-studied probiotic blend for body fat and weight management—built for supplement brands and functional food innovators." />
+  <meta name="theme-color" content="#0b0f1a" />
+  <style>
+    :root{
+      --bg:#0b0f1a;
+      --card:#10182a;
+      --muted:#9aa6bf;
+      --text:#eaf0ff;
+      --line:rgba(255,255,255,.10);
+      --accent:#7c5cff;
+      --accent2:#21d4fd;
+      --good:#33d69f;
+      --shadow: 0 20px 60px rgba(0,0,0,.35);
+      --radius: 22px;
+      --max: 1120px;
+      --font: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:var(--font);
+      background:
+        radial-gradient(1200px 700px at 80% -10%, rgba(124,92,255,.35), transparent 60%),
+        radial-gradient(900px 600px at 10% 0%, rgba(33,212,253,.22), transparent 55%),
+        radial-gradient(900px 650px at 50% 110%, rgba(51,214,159,.10), transparent 60%),
+        var(--bg);
+      color:var(--text);
+      line-height:1.45;
+    }
+    a{color:inherit}
+    .wrap{max-width:var(--max); margin:0 auto; padding:28px 20px 90px;}
+    .nav{
+      display:flex; align-items:center; justify-content:space-between; gap:14px;
+      padding:12px 14px; border:1px solid var(--line); border-radius:999px;
+      background:rgba(16,24,42,.55); backdrop-filter: blur(10px);
+      position:sticky; top:14px; z-index:30;
+    }
+    .brand{display:flex; align-items:center; gap:10px; text-decoration:none}
+    .logo{
+      width:34px; height:34px; border-radius:12px;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      box-shadow: 0 10px 30px rgba(124,92,255,.25);
+    }
+    .brand b{letter-spacing:.2px}
+    .navlinks{display:flex; gap:10px; align-items:center}
+    .navlinks a{
+      text-decoration:none; font-size:14px; color:var(--muted);
+      padding:8px 10px; border-radius:999px;
+    }
+    .navlinks a:hover{color:var(--text); background:rgba(255,255,255,.06)}
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center; gap:10px;
+      padding:10px 14px; border-radius:999px; border:1px solid var(--line);
+      background:rgba(255,255,255,.06);
+      color:var(--text); text-decoration:none; font-weight:600; font-size:14px;
+      transition:transform .15s ease, background .15s ease;
+      white-space:nowrap;
+    }
+    .btn:hover{transform: translateY(-1px); background:rgba(255,255,255,.10)}
+    .btn.primary{
+      border:none;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      color:#071022;
+      box-shadow: 0 20px 45px rgba(124,92,255,.18);
+    }
+    .hero{
+      padding:44px 6px 10px;
+      display:grid; grid-template-columns: 1.15fr .85fr; gap:22px;
+      align-items:stretch;
+    }
+    .kicker{
+      display:inline-flex; gap:8px; align-items:center;
+      padding:8px 12px; border:1px solid var(--line); border-radius:999px;
+      background:rgba(255,255,255,.05);
+      color:var(--muted); font-size:13px;
+    }
+    .dot{width:9px; height:9px; border-radius:50%; background:var(--good); box-shadow:0 0 0 6px rgba(51,214,159,.12)}
+    h1{
+      margin:14px 0 10px;
+      font-size: clamp(34px, 4vw, 54px);
+      line-height:1.05;
+      letter-spacing:-.9px;
+    }
+    .sub{
+      margin:0 0 18px;
+      color:var(--muted);
+      font-size:16px;
+      max-width:62ch;
+    }
+    .ctaRow{display:flex; gap:10px; flex-wrap:wrap; margin:14px 0 14px}
+    .fine{
+      color:var(--muted);
+      font-size:12.5px;
+      margin:10px 0 0;
+    }
+    .panel{
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      background: rgba(16,24,42,.70);
+      box-shadow: var(--shadow);
+      overflow:hidden;
+    }
+    .panel.pad{padding:18px}
+    .stats{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:10px;
+      padding:14px;
+      background: rgba(255,255,255,.03);
+      border-top:1px solid var(--line);
+    }
+    .stat{
+      border:1px solid var(--line);
+      border-radius:18px;
+      padding:14px 14px 12px;
+      background: rgba(0,0,0,.12);
+    }
+    .stat b{display:block; font-size:18px; letter-spacing:-.2px}
+    .stat span{display:block; color:var(--muted); font-size:12.5px; margin-top:6px}
+    .figure{
+      padding:18px 18px 0;
+      display:flex; flex-direction:column; gap:10px;
+      min-height: 320px;
+    }
+    .mock{
+      height: 245px;
+      border-radius:18px;
+      border:1px solid var(--line);
+      background:
+        radial-gradient(240px 160px at 30% 40%, rgba(124,92,255,.35), transparent 60%),
+        radial-gradient(280px 190px at 70% 35%, rgba(33,212,253,.25), transparent 60%),
+        radial-gradient(240px 180px at 60% 80%, rgba(51,214,159,.16), transparent 60%),
+        linear-gradient(180deg, rgba(255,255,255,.05), rgba(0,0,0,.10));
+      position:relative;
+      overflow:hidden;
+    }
+    .pill{
+      position:absolute; inset:auto auto 18px 18px;
+      padding:10px 12px; border-radius:999px;
+      border:1px solid var(--line); background:rgba(11,15,26,.65);
+      font-size:13px; color:var(--text);
+      backdrop-filter: blur(10px);
+    }
+    .tag{
+      position:absolute; inset:18px 18px auto auto;
+      padding:10px 12px; border-radius:999px;
+      border:1px solid rgba(255,255,255,.18);
+      background: rgba(255,255,255,.06);
+      font-size:13px; color:var(--muted);
+      backdrop-filter: blur(10px);
+    }
+    .tag b{color:var(--text)}
+    .section{
+      margin-top:28px;
+      display:grid; grid-template-columns: 1fr 1fr; gap:16px;
+    }
+    .section h2{
+      margin:0 0 10px;
+      font-size:20px; letter-spacing:-.3px;
+    }
+    .bullets{
+      margin:0; padding:0; list-style:none; display:grid; gap:10px;
+    }
+    .li{
+      display:flex; gap:12px; padding:12px;
+      border:1px solid var(--line); border-radius:18px;
+      background: rgba(255,255,255,.03);
+    }
+    .ic{
+      width:34px; height:34px; border-radius:14px;
+      background: rgba(124,92,255,.15);
+      border:1px solid rgba(124,92,255,.35);
+      display:flex; align-items:center; justify-content:center;
+      flex:0 0 auto;
+    }
+    .li b{display:block; font-size:14px}
+    .li p{margin:4px 0 0; color:var(--muted); font-size:13px}
+    .grid3{
+      display:grid; grid-template-columns: repeat(3,1fr); gap:12px;
+      margin-top:14px;
+    }
+    .mini{
+      border:1px solid var(--line);
+      border-radius:18px;
+      padding:14px;
+      background: rgba(255,255,255,.03);
+    }
+    .mini b{display:block; font-size:14px}
+    .mini p{margin:8px 0 0; color:var(--muted); font-size:13px}
+    .foot{
+      margin-top:26px;
+      color:var(--muted);
+      font-size:12.5px;
+      border-top:1px solid var(--line);
+      padding-top:16px;
+    }
+    .kbd{
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono","Courier New", monospace;
+      font-size:12px;
+      padding:2px 8px;
+      border:1px solid var(--line);
+      border-bottom-color: rgba(255,255,255,.18);
+      border-radius:999px;
+      background: rgba(0,0,0,.18);
+      color: var(--text);
+    }
+    .note{
+      color:var(--muted);
+      font-size:13px;
+      margin:10px 0 0;
+    }
+    @media (max-width: 920px){
+      .hero{grid-template-columns:1fr; padding-top:30px}
+      .section{grid-template-columns:1fr}
+      .grid3{grid-template-columns:1fr}
+      .stats{grid-template-columns:1fr}
+      .navlinks{display:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="nav" aria-label="Top navigation">
+      <a class="brand" href="#top">
+        <span class="logo" aria-hidden="true"></span>
+        <div>
+          <b>FatSlim™</b><br/>
+          <span style="font-size:12px;color:var(--muted);">HY7601 + KY1032</span>
+        </div>
+      </a>
+      <nav class="navlinks" aria-label="Sections">
+        <a href="#overview">Overview</a>
+        <a href="#evidence">Evidence</a>
+        <a href="#applications">Applications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div style="display:flex; gap:10px; align-items:center;">
+        <a class="btn" href="#evidence">View Data Snapshot</a>
+        <a class="btn primary" href="#contact">Book a Meeting</a>
+      </div>
+    </header>
+
+    <main id="top" class="hero">
+      <section>
+        <div class="kicker">
+          <span class="dot" aria-hidden="true"></span>
+          Anti-obesity probiotic ingredient for <b>supplement & functional food brands</b>
+        </div>
+
+        <h1>Body-fat management powered by a clinically studied dual-strain probiotic blend.</h1>
+
+        <p class="sub">
+          <b>One-line intro (target included):</b> FatSlim™ (L. curvatus HY7601 + L. plantarum KY1032) is a science-backed probiotic blend designed for brands targeting adults with overweight who want body-fat and weight management support.
+        </p>
+
+        <div class="ctaRow">
+          <a class="btn primary" href="#contact">Request a Sample & Spec Sheet</a>
+          <a class="btn" href="#applications">Explore Formulation Options</a>
+          <a class="btn" href="#evidence">Clinical Trial Snapshot</a>
+        </div>
+
+        <p class="fine">
+          Evidence includes a 12-week randomized, double-blind, placebo-controlled human study (72 adults with overweight) reporting improvements in body weight, visceral fat mass, and waist circumference with daily intake of <span class="kbd">1×10¹⁰ CFU</span>. (Study details: <a href="https://www.mdpi.com/2072-6643/14/12/2484" target="_blank" rel="noopener">Mo et al., 2022, Nutrients</a>.)
+        </p>
+
+        <p class="fine">
+          Ingredient positioning and recommended daily intake are also summarized by the ingredient developer/manufacturer here:
+          <a href="https://www.hy.co.kr/en/business/research-development/probiotics/hy7601-ky1032" target="_blank" rel="noopener">hy Co., Ltd. FatSlim™ page</a>.
+        </p>
+      </section>
+
+      <aside class="panel" aria-label="Product visual and quick stats">
+        <div class="figure">
+          <div class="mock" role="img" aria-label="Abstract product visual background">
+            <div class="tag"><b>Expo-ready</b> / ingredient story</div>
+            <div class="pill">HY7601 + KY1032 • 10B CFU/day reference</div>
+          </div>
+          <div class="note">
+            Minimal, premium layout designed for trade shows, partner outreach, and brand decks—optimized for a single-page GitHub Pages deployment.
+          </div>
+        </div>
+
+        <div class="stats" aria-label="Quick facts">
+          <div class="stat">
+            <b>12 weeks</b>
+            <span>Human RCT duration reported in Mo et al., 2022 (<a href="https://www.mdpi.com/2072-6643/14/12/2484" target="_blank" rel="noopener">source</a>)</span>
+          </div>
+          <div class="stat">
+            <b>1×10¹⁰ CFU/day</b>
+            <span>Daily intake described in Mo et al., 2022 and hy ingredient page (<a href="https://www.mdpi.com/2072-6643/14/12/2484" target="_blank" rel="noopener">study</a>, <a href="https://www.hy.co.kr/en/business/research-development/probiotics/hy7601-ky1032" target="_blank" rel="noopener">hy page</a>)</span>
+          </div>
+          <div class="stat">
+            <b>Dual strain</b>
+            <span>L. curvatus HY7601 + L. plantarum KY1032 (<a href="https://www.mdpi.com/2072-6643/14/12/2484" target="_blank" rel="noopener">study</a>)</span>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <section id="overview" class="section">
+      <div class="panel pad">
+        <h2>Why FatSlim™</h2>
+        <ul class="bullets">
+          <li class="li">
+            <div class="ic" aria-hidden="true">◎</div>
+            <div>
+              <b>Clinically evaluated for adiposity-related endpoints</b>
+              <p>
+                The 12-week RCT in adults with overweight reported reductions in body weight, visceral fat mass, and waist circumference versus placebo.
+                (<a href="https://www.mdpi.com/2072-6643/14/12/2484" target="_blank" rel="noopener">Mo et al., 2022</a>)
+              </p>
+            </div>
+          </li>
+          <li class="li">
+            <div class="ic" aria-hidden="true">↻</div>
+            <div>
+              <b>Microbiome modulation narrative (brand-friendly)</b>
+              <p>
+                Reported shifts in gut microbiota composition in the clinical publication support a compelling “microbiome → metabolism” story.
+                (<a href="https://www.mdpi.com/2072-6643/14/12/2484" target="_blank" rel="noopener">Nutrients paper</a>)
+              </p>
+            </div>
+          </li>
+          <li class="li">
+            <div class="ic" aria-hidden="true">▣</div>
+            <div>
+              <b>Regulatory/ingredient positioning reference</b>
+              <p>
+                The manufacturer’s ingredient page provides an at-a-glance summary for B2B discussions (intake, positioning, and claims framing).
+                (<a href="https://www.hy.co.kr/en/business/research-development/probiotics/hy7601-ky1032" target="_blank" rel="noopener">hy Co., Ltd.</a>)
+              </p>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="panel pad">
+        <h2>Best-fit target & use cases</h2>
+        <div class="grid3">
+          <div class="mini">
+            <b>Target consumer</b>
+            <p>Adults with overweight seeking body-fat and waistline management support alongside diet/exercise routines.</p>
+          </div>
+          <div class="mini">
+            <b>Brand positioning</b>
+            <p>“Clinically studied dual-strain probiotic for body composition support” (with compliant disclaimers per market).</p>
+          </div>
+          <div class="mini">
+            <b>Go-to-market</b>
+            <p>Trade show lead capture → follow-up with spec sheet, COA, stability package, and formulation proposal.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="evidence" class="section">
+      <div class="panel pad">
+        <h2>Evidence snapshot (for partner conversations)</h2>
+        <ul class="bullets">
+          <li class="li">
+            <div class="ic" aria-hidden="true">RCT</div>
+            <div>
+              <b>Human randomized, double-blind, placebo-controlled trial (12 weeks)</b>
+              <p>
+                72 adults with overweight; daily intake of 1×10¹⁰ CFU; outcomes included body weight, visceral fat mass, waist circumference, and adiponectin.
+                (<a href="https://www.mdpi.com/2072-6643/14/12/2484" target="_blank" rel="noopener">Mo et al., 2022</a>)
+              </p>
+            </div>
+          </li>
+          <li class="li">
+            <div class="ic" aria-hidden="true">JFF</div>
+            <div>
+              <b>Additional human study reporting adiposity changes</b>
+              <p>
+                A 12-week intervention reported reductions in body fat percentage/mass (DEXA) and subcutaneous fat area (CT), plus changes in oxidative/inflammatory markers.
+                (<a href="https://www.sciencedirect.com/science/article/pii/S1756464615005034" target="_blank" rel="noopener">Jung et al., 2015, Journal of Functional Foods</a>)
+              </p>
+            </div>
+          </li>
+          <li class="li">
+            <div class="ic" aria-hidden="true">Pre</div>
+            <div>
+              <b>Preclinical support for obesity-related mechanisms</b>
+              <p>
+                In diet-induced obese mice, supplementation was associated with reduced weight gain and fat accumulation and altered gut microbiota.
+                (<a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0059470" target="_blank" rel="noopener">Park et al., 2013, PLOS ONE</a>)
+              </p>
+            </div>
+          </li>
+        </ul>
+        <p class="fine">
+          Note: Exact claims and allowable language depend on local regulations and your finished product format (capsule, stick, sachet, etc.).
+          This page is a marketing summary and not medical advice.
+        </p>
+      </div>
+
+      <div class="panel pad">
+        <h2>What you can say at an expo (safe, professional phrasing)</h2>
+        <ul class="bullets">
+          <li class="li">
+            <div class="ic" aria-hidden="true">✓</div>
+            <div>
+              <b>“Clinically studied dual-strain probiotic for body composition support.”</b>
+              <p>Supported by the published 12-week RCT in adults with overweight. (<a href="https://www.mdpi.com/2072-6643/14/12/2484" target="_blank" rel="noopener">source</a>)</p>
+            </div>
+          </li>
+          <li class="li">
+            <div class="ic" aria-hidden="true">✓</div>
+            <div>
+              <b>“Designed to fit modern weight-management stacks.”</b>
+              <p>Pairs well with protein, fiber, and lifestyle programs—keep the message centered on “support” rather than “treatment.”</p>
+            </div>
+          </li>
+          <li class="li">
+            <div class="ic" aria-hidden="true">✓</div>
+            <div>
+              <b>“Clear dosage story: 10B CFU/day reference.”</b>
+              <p>Consistent reference point across published study and manufacturer summary. (<a href="https://www.hy.co.kr/en/business/research-development/probiotics/hy7601-ky1032" target="_blank" rel="noopener">hy page</a>)</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="applications" class="section">
+      <div class="panel pad">
+        <h2>Applications & formats</h2>
+        <div class="grid3">
+          <div class="mini">
+            <b>Capsules</b>
+            <p>Fastest route for evidence-aligned dosing communication and premium positioning.</p>
+          </div>
+          <div class="mini">
+            <b>Sticks / sachets</b>
+            <p>Convenient daily routine format for “metabolic support” bundles.</p>
+          </div>
+          <div class="mini">
+            <b>Functional foods</b>
+            <p>Opportunity for co-ingredient storytelling (fiber, polyphenols, protein) while maintaining compliant claims.</p>
+          </div>
+        </div>
+        <p class="fine">
+          If you need an expo-tailored “sell sheet” (one-pager PDF) and QR-ready lead capture block, this HTML structure is designed to be repurposed easily.
+        </p>
+      </div>
+
+      <div class="panel pad" id="contact">
+        <h2>Lead capture (trade show ready)</h2>
+        <p class="sub" style="margin-top:0">
+          Add your email and company details below, then follow up with a spec sheet, COA, and pricing/MOQ.
+          (This demo uses a simple <span class="kbd">mailto:</span> action for maximum GitHub Pages compatibility.)
+        </p>
+
+        <form action="mailto:YOUR_EMAIL@company.com" method="post" enctype="text/plain" class="panel pad" style="background:rgba(255,255,255,.03); box-shadow:none;">
+          <div style="display:grid; grid-template-columns: 1fr 1fr; gap:10px;">
+            <label>
+              <div style="font-size:13px;color:var(--muted); margin:0 0 6px;">Name</div>
+              <input name="Name" required
+                style="width:100%; padding:12px 12px; border-radius:14px; border:1px solid var(--line); background:rgba(0,0,0,.18); color:var(--text); outline:none;"
+                placeholder="Jane Doe"/>
+            </label>
+            <label>
+              <div style="font-size:13px;color:var(--muted); margin:0 0 6px;">Company</div>
+              <input name="Company" required
+                style="width:100%; padding:12px 12px; border-radius:14px; border:1px solid var(--line); background:rgba(0,0,0,.18); color:var(--text); outline:none;"
+                placeholder="Brand / Distributor / OEM"/>
+            </label>
+          </div>
+
+          <div style="display:grid; grid-template-columns: 1fr 1fr; gap:10px; margin-top:10px;">
+            <label>
+              <div style="font-size:13px;color:var(--muted); margin:0 0 6px;">Email</div>
+              <input name="Email" type="email" required
+                style="width:100%; padding:12px 12px; border-radius:14px; border:1px solid var(--line); background:rgba(0,0,0,.18); color:var(--text); outline:none;"
+                placeholder="name@company.com"/>
+            </label>
+            <label>
+              <div style="font-size:13px;color:var(--muted); margin:0 0 6px;">Interest</div>
+              <select name="Interest"
+                style="width:100%; padding:12px 12px; border-radius:14px; border:1px solid var(--line); background:rgba(0,0,0,.18); color:var(--text); outline:none;">
+                <option>Samples + Spec Sheet</option>
+                <option>Pricing / MOQ</option>
+                <option>Finished Product Proposal</option>
+                <option>Distribution Partnership</option>
+              </select>
+            </label>
+          </div>
+
+          <label style="display:block; margin-top:10px;">
+            <div style="font-size:13px;color:var(--muted); margin:0 0 6px;">Message</div>
+            <textarea name="Message" rows="4"
+              style="width:100%; padding:12px 12px; border-radius:14px; border:1px solid var(--line); background:rgba(0,0,0,.18); color:var(--text); outline:none;"
+              placeholder="Tell us your target market, desired format (capsule/stick/food), and timeline."></textarea>
+          </label>
+
+          <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:12px;">
+            <button class="btn primary" type="submit">Send Inquiry</button>
+            <a class="btn" href="#top">Back to Top</a>
+          </div>
+
+          <p class="fine" style="margin-top:10px;">
+            Tip: Replace <span class="kbd">YOUR_EMAIL@company.com</span> with your sales inbox. For true lead capture (no mail client),
+            swap this form to a lightweight endpoint (Formspree, Getform, Netlify Forms) while keeping GitHub Pages hosting.
+          </p>
+        </form>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <div>
+        <b>Sources referenced on this page:</b>
+        <ul style="margin:10px 0 0; padding-left:18px; color:var(--muted);">
+          <li>
+            Mo et al., 2022 (Nutrients): <a href="https://www.mdpi.com/2072-6643/14/12/2484" target="_blank" rel="noopener">https://www.mdpi.com/2072-6643/14/12/2484</a>
+          </li>
+          <li>
+            hy Co., Ltd. FatSlim™ page: <a href="https://www.hy.co.kr/en/business/research-development/probiotics/hy7601-ky1032" target="_blank" rel="noopener">https://www.hy.co.kr/en/business/research-development/probiotics/hy7601-ky1032</a>
+          </li>
+          <li>
+            Jung et al., 2015 (Journal of Functional Foods): <a href="https://www.sciencedirect.com/science/article/pii/S1756464615005034" target="_blank" rel="noopener">https://www.sciencedirect.com/science/article/pii/S1756464615005034</a>
+          </li>
+          <li>
+            Park et al., 2013 (PLOS ONE): <a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0059470" target="_blank" rel="noopener">https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0059470</a>
+          </li>
+        </ul>
+      </div>
+
+      <p style="margin:14px 0 0;">
+        © <span id="year"></span> FatSlim™ landing page draft. This material is for B2B marketing communication only and does not constitute medical advice.
+      </p>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
